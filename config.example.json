@@ -1,0 +1,1 @@
+[{"endpoint":"tcp://127.0.0.1:8091","grace_seconds":900,"kind":"validator","name":"validator-1","netuid":1},{"endpoint":"http://127.0.0.1:8091/health","grace_seconds":600,"kind":"miner","name":"miner-1","netuid":8}]
